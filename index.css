@@ -1,52 +1,39 @@
 .accordion-button:not(.collapsed) {
-    background-color: rgb(252, 229, 210);
-    color: #b55f03;
+  background-color: rgb(252, 229, 210);
+  color: #b55f03;
 }
-.accordion-button:focus{
-    box-shadow: 0 0 0 0.25rem rgb(250, 219, 193);
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgb(250, 219, 193);
 }
-.form-control:focus{
-    box-shadow: rgb(250, 219, 193) 0px 0px 0px 0.25rem;
-    border-color: rgb(250, 219, 193);
+.form-control:focus {
+  box-shadow: rgb(250, 219, 193) 0px 0px 0px 0.25rem;
+  border-color: rgb(250, 219, 193);
 }
-.btn{
-    background-color: rgb(250, 219, 193);
+.btn:hover {
+  color: rgb(194, 159, 134);
+  border-color: rgb(194, 159, 134);
 }
-.btn:hover{
-    color: white;
-    background-color: rgb(240, 198, 163);
+.form-check-input:focus,
+.form-select:focus {
+  border-color: rgb(240, 198, 163);
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgb(250, 219, 193);
 }
-.form-check-input:focus, .form-select:focus{
-    border-color: rgb(240, 198, 163);
-    outline: 0;
-    box-shadow: 0 0 0 .25rem rgb(250, 219, 193);
+.form-check-input:checked {
+  border-color: rgb(240, 198, 163);
+  background-color: rgb(250, 219, 193);
 }
-.form-check-input:checked{
-    border-color: rgb(240, 198, 163);
-    background-color: rgb(250, 219, 193);
+.btn-popover {
+  background-color: transparent;
+  border: none;
 }
-a{
-    color: rgb(240, 198, 163);
-    text-decoration: none;
+.btn-popover:hover {
+  background-color: transparent;
+  color: rgb(13, 202, 240);
 }
-
-.btn-popover{
-    background-color: transparent;
-    border: none;
-}
-.btn-popover:hover{
-    background-color: transparent;
-    color: rgb(13, 202, 240);
-}
-.titulo{
-    font-family: cursive;
-    font-weight: bold;
-    color: rgb(233, 183, 141);
-    text-shadow: 1px 1px 1px rgb(169, 169, 168);
-}
-.border-top{
-    border-color: rgb(169, 169, 168) !important;
-}
-.carrousel-title{
-    color: rgb(82, 59, 36);
+.titulo {
+  font-family: cursive;
+  font-weight: bold;
+  color: rgb(233, 183, 141);
+  text-shadow: 1px 1px 1px rgb(169, 169, 168);
 }
