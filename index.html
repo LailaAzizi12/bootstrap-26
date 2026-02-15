@@ -45,6 +45,7 @@
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="d-flex">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
               <li class="nav-item">
                 <a
@@ -63,19 +64,14 @@
                 >
               </li>
               <li class="nav-item ms-1">
-                <a
-                  class="nav-link"
-                  aria-current="page"
-                  href="#scrollFAQ"
+                  <a class="nav-link" aria-current="page" href="#scrollFAQ"
                   >FAQ</a
                 >
               </li>
               <li class="nav-item ms-1">
-                <a
-                  class="nav-link"
-                  aria-current="page"
-                  href="#scrollNosotros"
-                  >Sobre Nosotros</a>
+                  <a class="nav-link" aria-current="page" href="#scrollNosotros"
+                    >Sobre Nosotros</a
+                  >
               </li>
               <li class="nav-item ms-1">
                 <a
@@ -85,17 +81,22 @@
                   >Promos</a
                 >
               </li>
+                <li class="nav-item ms-1">
+                  <a class="nav-link" aria-current="page" href="#scrollContacto"
+                    >Contacto</a
+                  >
+                </li>
             </ul>
-            <ul class="navbar-nav mb-2 mb-lg-0">
-              <li class="nav-item">
-                <form class="d-flex" role="search">
+            </div>
+            <div class="d-flex ms-auto gap-2">
+              <form class="d-flex me-4 pe-5" role="search">
                   <input
                     class="form-control me-1 d-inline-flex focus-ring focus-ring-warning py-1 px-2 text-decoration-none border rounded-2"
                     type="search"
                     placeholder="Quiero probar ..."
                     aria-label="Search"
                   />
-                  <button class="btn" type="submit">
+                <button class="btn border ms-1" type="submit">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       width="20"
@@ -110,9 +111,8 @@
                     </svg>
                   </button>
                 </form>
-              </li>
-              <li class="nav-item dropdown ms-2">
-                <div class="btn-group">
+
+              <div class="btn-group border">
                   <button
                     type="button"
                     class="btn dropdown-toggle"
@@ -128,7 +128,7 @@
                       class="align-text-bottom me-2"
                     />ES
                   </button>
-                  <ul class="dropdown-menu dropdown-menu-lg-end">
+                <ul class="dropdown-menu dropdown-menu-lg-end mt-1">
                     <li>
                       <button class="dropdown-item" type="button">
                         <img
@@ -164,11 +164,24 @@
                     </li>
                   </ul>
                 </div> 
-              </li>
-            </ul>
-            <a href="src/admin.html"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="black" class="bi bi-gear-fill ms-2 align-text-top" viewBox="0 0 16 16">
-              <path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"/>
-            </svg></a>
+              <a
+                href="src/admin.html"
+                class="btn border d-flex align-items-center me-2"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="black"
+                  class="bi bi-gear-fill align-text-top"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"
+                  />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
       </nav>
